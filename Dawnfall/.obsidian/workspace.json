@@ -1,24 +1,24 @@
 {
   "main": {
-    "id": "883da2d971d7db01",
+    "id": "fee4b10707e24da4",
     "type": "split",
     "children": [
       {
-        "id": "226e0006f1793175",
+        "id": "fcd10a6d583e170d",
         "type": "tabs",
         "children": [
           {
-            "id": "3b4c50bc8042f590",
+            "id": "3e202e4e958b74d1",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "01 Universe/Magic Arts/Mythical Magic/God Spirit.md",
+                "file": "03 Characters/Aurvara/Bairon.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "God Spirit"
+              "title": "Bairon"
             }
           }
         ]
@@ -27,15 +27,15 @@
     "direction": "vertical"
   },
   "left": {
-    "id": "ffcb8ed3be471f6f",
+    "id": "612032b06042c3fb",
     "type": "split",
     "children": [
       {
-        "id": "4c629bab94229d8c",
+        "id": "b78f15021c05efd3",
         "type": "tabs",
         "children": [
           {
-            "id": "268eb8f907cfe6a5",
+            "id": "bac0b7d24c9f2f6d",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -50,12 +50,12 @@
             }
           },
           {
-            "id": "f9b35219704f774d",
+            "id": "6c15ace6df54b777",
             "type": "leaf",
             "state": {
               "type": "search",
               "state": {
-                "query": "path:",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -67,11 +67,14 @@
             }
           },
           {
-            "id": "79760da125cd79bc",
+            "id": "ff3abe9cb6f21937",
             "type": "leaf",
             "state": {
               "type": "bookmarks",
-              "state": {},
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
               "icon": "lucide-bookmark",
               "title": "Bookmarks"
             }
@@ -83,20 +86,20 @@
     "width": 300
   },
   "right": {
-    "id": "13549e1a7625f4ee",
+    "id": "840f4e1bc9375314",
     "type": "split",
     "children": [
       {
-        "id": "854a63c9b2d10a56",
+        "id": "f3bbe4e16496ef18",
         "type": "tabs",
         "children": [
           {
-            "id": "69c566a7e7f0ee61",
+            "id": "1555a81d3facd087",
             "type": "leaf",
             "state": {
               "type": "backlink",
               "state": {
-                "file": "01 Universe/Magic Arts/Physical Magic.md",
+                "file": "03 Characters/Aurvara/Bairon.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -110,21 +113,21 @@
             }
           },
           {
-            "id": "5e85357094a1f272",
+            "id": "8d6427af73793dc9",
             "type": "leaf",
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Welcome.md",
+                "file": "03 Characters/Aurvara/Bairon.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from Welcome"
+              "title": "Outgoing links"
             }
           },
           {
-            "id": "d6b594f66795f291",
+            "id": "bbe58041215b869f",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -139,7 +142,7 @@
             }
           },
           {
-            "id": "9af0d0a284dfa441",
+            "id": "de0a155a09b8832c",
             "type": "leaf",
             "state": {
               "type": "all-properties",
@@ -153,18 +156,18 @@
             }
           },
           {
-            "id": "ea2036c0395abee7",
+            "id": "5b8436c68fa5b351",
             "type": "leaf",
             "state": {
               "type": "outline",
               "state": {
-                "file": "Welcome.md",
+                "file": "03 Characters/Aurvara/Bairon.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Welcome"
+              "title": "Outline"
             }
           }
         ]
@@ -186,49 +189,10 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "3b4c50bc8042f590",
+  "active": "3e202e4e958b74d1",
   "lastOpenFiles": [
-    "01 Universe/Magic Arts/Magic Arts.md",
-    "02 Stories/0 Lucidious.md",
-    "01 Universe/Realms.md",
-    "01 Universe/History.md",
-    "01 Universe/Cosmology.md",
-    "01 Universe/Magic Arts/Mythical Magic/Vessel Frame.md",
-    "03 Characters/Aurvara/Bairon.md",
     "03 Characters/Aurvara/Evans character.md",
-    "03 Characters/Aurvara/Halira.md",
-    "03 Characters/Aurvara/Natalie Love.md",
-    "02 Stories/3 Omega.md",
-    "02 Stories/2 Aurvara.md",
-    "02 Stories/1 Alpha.md",
-    "01 Universe/Magic Arts/Physical Magic.md",
-    "03 Characters/Aurvara/Corvelan.md",
-    "01 Universe/Magic Arts/Phase Magic/Temperature.md",
-    "01 Universe/Magic Arts/Phase Magic/Solid Magic.md",
-    "01 Universe/Magic Arts/Phase Magic/Liquid Magic.md",
-    "01 Universe/Magic Arts/Phase Magic/Gas Magic.md",
-    "00 Home/Home.md",
-    "03 Characters/Omega/Connor-Caelen.md",
-    "01 Universe/Magic Arts/Mythical Magic/God Spirit.md",
-    "01 Universe/Magic Arts/Mythical Magic/Devil Spirit.md",
-    "01 Universe/Races of People/Sylfen.md",
-    "01 Universe/Races of People/Siravell.md",
-    "01 Universe/Races of People/Highborn Kin.md",
-    "Assets/Images/Corvelan.jpeg",
-    "Assets/Images/Corvelan(2).jpg",
-    "Assets/Images/Cian.jpg",
-    "Assets/Images/Bairon.jpg",
-    "Assets/Images/adult halira.jpeg",
-    "Assets/Images",
-    "06 Items",
-    "07 Creatures/Untitled",
-    "01 Universe/Races of People",
-    "Untitled.canvas",
-    "Excalidraw",
-    "Assets/Templates",
-    "01 Universe/Magic Arts/Mythical Magic",
-    "01 Universe/Magic Arts/Irregular Magic",
-    "01 Universe/Magic Arts/Elemental Magic",
-    "Connor"
+    "03 Characters/Aurvara/Bairon.md",
+    "00 Home/Home.md"
   ]
 }
