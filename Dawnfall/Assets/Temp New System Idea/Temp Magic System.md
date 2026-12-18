@@ -21,7 +21,7 @@ All magic comes from a parallel realm which was discovered by ancient humans bef
 
 ## Gods Domains
 
-God gives you the choice between two domains to pledge to. This choice determens whether your spells and abilities develop through the mage or warrior path.
+God gives you the choice between two domains to pledge to. This choice determines whether your spells and abilities develop through the mage or warrior path.
 - Angel Domains
 - Physical Domain (Vessels)
 - Non-Physical Domain (Spirits)
@@ -31,7 +31,8 @@ God gives you the choice between two domains to pledge to. This choice determens
 This 
 - Space Magic/Arts
 - Secrecy Magic/Arts
-- 
+- Illusion Magic/Arts
+- Dark Magic/Arts
 
 ## Matter Domain
 
@@ -45,7 +46,6 @@ This
 ## Time Domain
 
 This
-- Dark Magic/Arts
 - Light Magic/Arts
 - Time Magic/Arts
-- Illusion Magic/Arts
+- 

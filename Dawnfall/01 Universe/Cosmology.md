@@ -29,15 +29,15 @@ No Angel rules above another — except in origin.
 **Domain:** Motion, force, stamina, and the structure of the body
 
 - Governs Physical Magic.
-- Oversees strength, endurance, reflex, and kinetic force.
+- Oversees strength, endurance, reflexes, and kinetic force.
 - Ensures matter obeys impact and momentum.
 - Most universally influential Angel in daily life.
-- Bestows God spirits onto people with the help of the other angels
+- Bestows God's spirits onto people with the help of the other angels
 
 All living things unknowingly draw from this Angel.
 
 ## Phase Angels
-These Angels govern the three primal phases forces and the change between them. They represent tangible, visible power within the natural world. They often work together and mix to create and govern elements.
+These Angels govern the three primal phase forces and the change between them. They represent tangible, visible power within the natural world. They often work together and mix to create and govern elements.
 
 - **Gas Angel**
 This Angel governs wind, breath, vibration, and sound. Associated with freedom, speed, and communication.

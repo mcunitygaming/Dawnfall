@@ -1,4 +1,4 @@
-**Symbolizes the non-physical spirit perfected**
+The Hero's Gene that **Symbolizes a perfected non-physical body/spirit**
 
 God Spirits are **manifestations of a person’s highest potential and essence**, born when a living being achieves perfect harmony between their mind, soul, and magic. Unlike ordinary magic cores, God Spirits are **sentient, semi-autonomous entities** that bond with their host, amplifying abilities far beyond mortal limits. They are not merely tools—they are extensions of the user’s spirit, reflecting their deepest nature.
 

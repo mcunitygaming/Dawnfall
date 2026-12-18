@@ -1,4 +1,4 @@
-In **Dawnfall**, the supreme creator is the **Christian God** — the singular origin of all existence. From Him came the **Angels**, each embodying a fundamental law of reality whether **Space, Time, and Matter**. These Angels are not “gods” by creation, but function as divine administrators of the world leading them to be worshiped as such (Mindism). It is known that Angels blessed the World Trees to bring magic into this world.
+In **Dawnfall**, the supreme creator is the **Christian God** — the singular origin of all existence. From Him came the **Angels**, each embodying a fundamental law of reality, whether **Space, Time, or Matter**. These Angels are not “gods” by creation, but function as divine administrators of the world, leading them to be worshiped as such (Mindism). It is known that Angels blessed the World Trees to bring magic into this world.
 
 They do not typically interfere directly. Instead, their influence manifests through:
 - Magic Arts
@@ -10,8 +10,8 @@ They do not typically interfere directly. Instead, their influence manifests thr
 ## Gods Domain
 
 **Domain(s):** Choose one
-- Physical (Deities Vessel)
-- Non-physical (Deities Spirit)
+- Physical (Deity's Vessel)
+- Non-physical (Deity's Spirit)
 
 **Angel(s):** Choose one
 - Space Angel
@@ -43,13 +43,13 @@ This Angel created the structure of reality and the other Angels. Governs Creati
 
 **Domain(s):**
 - Fire
-	- Governs heat, freezing, combustion, and energetic transformation. Associated with intensity, passion, destruction, and renewal.
+	- Heat, freezing, combustion, and energetic transformation. Associated with intensity, passion, destruction, and renewal.
 - Air
-	- Governs wind, breath, vibration, and sound. Associated with freedom, speed, and communication.
+	- Wind, breath, vibration, and sound. Associated with freedom, speed, and communication.
 - Water
-	- Governs water, flow, currents, and adaptability. Associated with healing, emotion, patience, and persistence.
+	- Water, flow, currents, and adaptability. Associated with healing, emotion, patience, and persistence.
 - Earth
-	- Governs stone, soil, metal, and structure. Associated with endurance, growth, stability, and permanence.
+	- Stone, soil, metal, and structure. Associated with endurance, growth, stability, and permanence.
 - Creation
 	- 
 - Fauna/Flora
